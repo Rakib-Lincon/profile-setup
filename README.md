@@ -1,6 +1,8 @@
 # profile-setup
+
+
 <h1 align="center">Hi 👋, I'm Rakib Lincon</h1>
-<h3 align="center">A passionate frontend deAspiring Backend & AI/ML Engineer | Python, Django | Building intelligent systems, one project at a time.</h3>
+<h3 align="center">Aspiring Backend & AI/ML Engineer | Python, Django | Building intelligent systems, one project at a time.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rakib-lincon&label=Profile%20views&color=0e75b6&style=flat" alt="rakib-lincon" /> </p>
 
