@@ -3,10 +3,7 @@
 --------------------------------
 <h1 align="center">Hi 👋, I'm Rakib Lincon</h1>
 <h3 align="center">Aspiring Backend & AI/ML Engineer | Python, Django | Building intelligent systems, one project at a time.</h3>
-<div aline="center">
 [![Portfolio](https://img.shields.io/badge/Portfolio-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/Rakib-Lincon)
-</div>
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rakib-lincon&label=Profile%20views&color=0e75b6&style=flat" alt="rakib-lincon" /> </p>
 
 - 🔭 I’m currently working on **Nexora Next-Gen Productivi.a Django web app** with PostgreSQL.ty Platform**
